@@ -13,7 +13,8 @@
       "downloadUrl": "https://github.com/lhly/ReMRSS-Mods/releases/download/battery-panel-v0.1.2/remrss-battery-panel-0.1.2.zip",
       "minimumHostVersionCode": 2027,
       "size": 2215,
-      "sha256": "d296e920a6721eb060dda95b56e68b9ac08b341647a7f232c652756fbff66ddb"
+      "sha256": "d296e920a6721eb060dda95b56e68b9ac08b341647a7f232c652756fbff66ddb",
+      "withdrawn": true
     },
     {
       "id": "remrss.community.counter",
@@ -27,7 +28,36 @@
       "downloadUrl": "https://github.com/lhly/ReMRSS-Mods/releases/download/community-preview-v2/remrss-counter-0.2.0.zip",
       "minimumHostVersionCode": 2027,
       "size": 2684,
-      "sha256": "2bf993274bd7245e52a32bda22ca40547768e22d0d470596b727e2e8de46ac51"
+      "sha256": "2bf993274bd7245e52a32bda22ca40547768e22d0d470596b727e2e8de46ac51",
+      "withdrawn": true
+    },
+    {
+      "id": "yingqiao.night-flight",
+      "name": "夜航 · 壁纸启动器",
+      "author": "映桥",
+      "authorFingerprint": "a4a959ac81e23c899bf8009f9ca830a84ce14680d91cbe5efed94ed8a106337c",
+      "version": "0.1.0",
+      "versionCode": 1,
+      "minimumAndroidApi": 36,
+      "summary": "为小米 17 Pro Max 的背屏提供四个可自选应用的快捷位。需要 Shizuku、虚拟投放和本地 AI 壁纸。",
+      "downloadUrl": "https://github.com/lhly/ReMRSS-Mods/releases/download/night-flight-v0.1.0/yingqiao-night-flight-0.1.0.zip",
+      "minimumHostVersionCode": 2027,
+      "size": 92382,
+      "sha256": "0c22f32e79b191a82771a6e1798109d99725dd746e04d21064ef2d0929e647a8"
+    },
+    {
+      "id": "yingqiao.rear-typewriter",
+      "name": "背屏打字机",
+      "author": "映桥",
+      "authorFingerprint": "a4a959ac81e23c899bf8009f9ca830a84ce14680d91cbe5efed94ed8a106337c",
+      "version": "0.1.1",
+      "versionCode": 2,
+      "minimumAndroidApi": 36,
+      "summary": "主屏输入、背屏逐字显示，退格即时。须使用包含打字机功能的映桥 v4 正式宿主。",
+      "downloadUrl": "https://github.com/lhly/ReMRSS-Mods/releases/download/rear-typewriter-v0.1.1/yingqiao-rear-typewriter-0.1.1.zip",
+      "minimumHostVersionCode": 2028,
+      "size": 2310,
+      "sha256": "d80b3a6e57d30584457666e47dd502f01c4873ee2b0cd248595765f84e2cd720"
     }
   ]
 }

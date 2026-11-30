@@ -1,0 +1,14 @@
+{
+  "id": "yingqiao.rear-typewriter",
+  "name": "背屏打字机",
+  "author": "映桥",
+  "authorFingerprint": "a4a959ac81e23c899bf8009f9ca830a84ce14680d91cbe5efed94ed8a106337c",
+  "version": "0.1.1",
+  "versionCode": 2,
+  "minimumAndroidApi": 36,
+  "summary": "主屏输入、背屏逐字显示，退格即时。须使用包含打字机功能的映桥 v4 正式宿主。",
+  "downloadUrl": "https://github.com/lhly/ReMRSS-Mods/releases/download/rear-typewriter-v0.1.1/yingqiao-rear-typewriter-0.1.1.zip",
+  "minimumHostVersionCode": 2028,
+  "size": 2310,
+  "sha256": "d80b3a6e57d30584457666e47dd502f01c4873ee2b0cd248595765f84e2cd720"
+}

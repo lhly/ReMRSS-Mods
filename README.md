@@ -30,9 +30,10 @@ ReMRSS 新版读取本仓库 `main/index.signed.json` 并验证维护者签名�
 
 从 ReMRSS 源码运行 `sdk/mod/prepare-community-repository.sh NEW_DIRECTORY`，会准备校验器、工作流、投稿模板与空目录。将生成的文件提交到 `lhly/ReMRSS-Mods` 的 `main`。保护 `main`：要求 PR、`Verify Mod catalogue / verify` 检查和代码所有者审批；限制直接推送。无需 Pages 或 App Token。
 
-## 体验社区预览
+## 首发 Mod
 
-在 ReMRSS 的「模块 → 浏览社区」中安装「电量面板」。要体验同作者升级，先从 `community-preview-v1` 下载 `remrss-counter-0.1.0.zip`，通过「选择 ZIP 文件」导入，再从社区更新计数器。新增的可选能力默认关闭。
+- [夜航 · 壁纸启动器](https://github.com/lhly/ReMRSS-Mods/releases/tag/night-flight-v0.1.0)：小米 17 Pro Max 专用。旧 RC6 可导入签名 ZIP；在有社区入口的映桥版本里，也可从「模块 → 社区」安装。
+- [背屏打字机](https://github.com/lhly/ReMRSS-Mods/releases/tag/rear-typewriter-v0.1.1)：需要已包含打字机功能的映桥 v4 宿主，旧 RC6 不支持。
 
 ## 发布已审核的签名目录
 
