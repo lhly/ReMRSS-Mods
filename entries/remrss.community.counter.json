@@ -10,5 +10,6 @@
   "downloadUrl": "https://github.com/lhly/ReMRSS-Mods/releases/download/community-preview-v2/remrss-counter-0.2.0.zip",
   "minimumHostVersionCode": 2027,
   "size": 2684,
-  "sha256": "2bf993274bd7245e52a32bda22ca40547768e22d0d470596b727e2e8de46ac51"
+  "sha256": "2bf993274bd7245e52a32bda22ca40547768e22d0d470596b727e2e8de46ac51",
+  "withdrawn": true
 }

@@ -10,5 +10,6 @@
   "downloadUrl": "https://github.com/lhly/ReMRSS-Mods/releases/download/battery-panel-v0.1.2/remrss-battery-panel-0.1.2.zip",
   "minimumHostVersionCode": 2027,
   "size": 2215,
-  "sha256": "d296e920a6721eb060dda95b56e68b9ac08b341647a7f232c652756fbff66ddb"
+  "sha256": "d296e920a6721eb060dda95b56e68b9ac08b341647a7f232c652756fbff66ddb",
+  "withdrawn": true
 }

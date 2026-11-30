@@ -1,0 +1,14 @@
+{
+  "id": "yingqiao.night-flight",
+  "name": "夜航 · 壁纸启动器",
+  "author": "映桥",
+  "authorFingerprint": "a4a959ac81e23c899bf8009f9ca830a84ce14680d91cbe5efed94ed8a106337c",
+  "version": "0.1.0",
+  "versionCode": 1,
+  "minimumAndroidApi": 36,
+  "summary": "为小米 17 Pro Max 的背屏提供四个可自选应用的快捷位。需要 Shizuku、虚拟投放和本地 AI 壁纸。",
+  "downloadUrl": "https://github.com/lhly/ReMRSS-Mods/releases/download/night-flight-v0.1.0/yingqiao-night-flight-0.1.0.zip",
+  "minimumHostVersionCode": 2027,
+  "size": 92382,
+  "sha256": "0c22f32e79b191a82771a6e1798109d99725dd746e04d21064ef2d0929e647a8"
+}
